@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="style.css" />
+    <title>Order Fuel</title>
+  </head>
+  <body>
+    <header>
+      <h1>Order Fuel</h1>
+    </header>
+    <section class="order-form">
+      <form id="fuel-form">
+        <label>Fuel Form :</label>
+        <select id="fuel-type" required>
+          <option value="">Select</option>
+          <option value="petrol">Petrol</option>
+          <option value="diesel">Diesel</option>
+        </select>
+        <label>Quantity(Litres):</label>
+        <input type="number" id="quantity" min="1" required />
+        <div class="price-section">
+          <p><strong>Total Price:</strong><span id="totalPrice">0</span></p>
+        </div>
+        <label>Delivery Address</label>
+        <textarea id="address"></textarea>
+        <button type="submit">Place Order</button>
+        <p>Welcome, <span id="username"></span>!</p>
+        <button onclick="logout()">Logout</button>
+      </form>
+
+      <script src="app.js"></script>
+    </section>
+  </body>
+</html>
